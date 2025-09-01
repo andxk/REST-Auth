@@ -1,0 +1,7 @@
+services:
+  app:
+    build: ./
+    image: 'myapp:1.17.2'
+    ports:
+      - '8080:8080'
+
